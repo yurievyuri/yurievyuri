@@ -2,9 +2,11 @@
 
 # Yura Yurev, Senior Full-Stack Engineer in London
 
-I build CRM platforms, connect them with telephony, WhatsApp and ERP, and move old code to a base that a team can test and maintain. I have done this for more than 10 years, for companies in the UK, the US and the UAE, mostly in PHP (Symfony, Laravel) and JavaScript (React, Next.js), with Go and AWS. Before that I worked in business roles, and I hold an MBA.
+I’ve spent more than 10 years building business software in PHP and JavaScript. At Currency Solutions in London, I work on a Symfony platform and its AWS infrastructure. I also built CS Phone, the desktop app that took over all calling features from our CRM.
 
-To discuss a role or a project, write to **[mail@yurev.uk](mailto:mail@yurev.uk)** or on **[LinkedIn](https://www.linkedin.com/in/yura-yurev-67a685182/)**. The full story is in the [CV](https://yurev.uk/cv/) ([PDF](https://yurev.uk/cv_yura_yurev_2026.pdf)) and at [yurev.uk](https://yurev.uk).
+I build my own products in Laravel, from a search engine for European legislation to a service that connects Garmin data to AI assistants. Before moving into software engineering, I worked on business systems implementation. I hold an MBA.
+
+**[CV 2027 (PDF)](https://yurev.uk/cv_yura_yurev_2027.pdf)** · [Full work history](https://yurev.uk/cv/) · [Portfolio](https://yurev.uk) · [LinkedIn](https://www.linkedin.com/in/yura-yurev-67a685182/) · [mail@yurev.uk](mailto:mail@yurev.uk)
 
 ## Products I built
 
@@ -12,40 +14,41 @@ To discuss a role or a project, write to **[mail@yurev.uk](mailto:mail@yurev.uk)
 <a href="https://novella.observer/"><img src="assets/novella.jpg" width="32%" alt="Novella home page: know about a change before it affects you"></a>
 <a href="https://specchietto.store/"><img src="assets/specchietto-store.jpg" width="32%" alt="Specchietto.store home page in Italian: find a car mirror by plate number on WhatsApp"></a>
 
-### [Sport Adviser](https://sportadviser.co.uk/): Garmin data for AI assistants
+### [Sport Adviser](https://sportadviser.co.uk/) · Garmin data for AI assistants
 
-You ask ChatGPT, Claude or Gemini about your workouts, sleep and recovery, and send new workouts to the watch. The MCP server behind it is built from scratch in Laravel, with about 70 tools and about 16,000 automated tests. [How to connect it](https://github.com/yurievyuri/garmin-mcp-server)
+Ask ChatGPT, Claude or Gemini about your training, sleep and recovery, then send a workout to your watch. I built the Laravel MCP server with around 70 tools, access controls, spending limits and automatic failover between providers. The test suite has about 16,000 automated tests. [Connection guide](https://github.com/yurievyuri/garmin-mcp-server)
 
-### [Novella](https://novella.observer/): website change tracker for rules, prices and laws
+### [Novella](https://novella.observer/) · Tracking changes to European legislation
 
-You give it a link, and it checks the page once a day, a week or a month and shows which words changed. For EU laws it also shows how a directive becomes national law. I built it alone on Laravel and PostgreSQL with pgvector, and it reached production 3 months after the first commit.
+Novella shows what changed between editions of a law and how EU directives become national law. I built a multilingual retrieval-augmented generation (RAG) pipeline that combines keyword and vector search in PostgreSQL with pgvector. A language model checks links between documents against quoted passages.
 
-### [Specchietto.store](https://specchietto.store/): car mirrors in Italy, sold through WhatsApp
+### [Specchietto.store](https://specchietto.store/) · Car mirrors over WhatsApp
 
-An AI assistant identifies the car from a plate number or a photo of the registration document, matches the mirror and sends a payment link. I built it for Tutto Per Quattro, Turin, on Laravel, Stripe and Twilio.
+I built a trilingual shop for Tutto Per Quattro in Turin using Laravel, Stripe and Twilio. Customers send a number plate or registration document over WhatsApp. The assistant matches the car to a mirror, creates an order and sends a payment link. I used language models to extract vehicle compatibility data for around 7,700 parts. The results went through human review.
 
 ## Selected work for companies
 
-- **Telephony, Currency Solutions.** Rebuilt it on Asterisk, joined it with the CRM and built a desktop softphone for Windows, macOS and Linux.
-- **AWS, Currency Solutions and Provident Estate.** Moved the systems to AWS and set up blue/green releases without downtime.
-- **Staff KPIs, Provident Estate, Dubai.** Built a React and Next.js dashboard used across a 500-person company, and led a team of 4 developers and designers.
+- **CS Phone at Currency Solutions.** I redesigned the interface from scratch and built the app with Electron and WebRTC for Windows, macOS and Linux. I also rebuilt the Asterisk phone system and linked call routing to customer records.
+- **Test servers on AWS.** Provisioning a server for a new feature used to take over an hour by hand. I automated it with AWS Step Functions, bringing setup time down to about 10 minutes.
+- **Symfony and operations.** I mentored two developers at Currency Solutions and introduced distributed tracing with OpenTelemetry and Grafana. I set up blue/green releases without downtime at both Currency Solutions and Provident Estate.
+- **Team lead at Provident Estate.** In this part-time role, I led a team of four developers and designers and built a live KPI dashboard with React, Next.js and TypeScript for a company of 500 people.
 
 ## Open source
 
-- **[claude-starter](https://github.com/yurievyuri/claude-starter)**: start a Claude Code project with engineering rules, each written around the damage it prevents. CC BY 4.0
-- **[website-editorial-rules](https://github.com/yurievyuri/website-editorial-rules)**: write and review website texts with checked facts, ready for search and AI answers. CC BY 4.0
-- **[php-address-parser](https://github.com/yurievyuri/php-address-parser)**: split postal addresses typed by people into street, city, postcode and country, in PHP 8.2+. MIT
-- **[macproxy](https://github.com/yurievyuri/macproxy)**: let several apps and AI agents share one Mac's Calendar and Reminders, each with its own key. MIT
+- **[claude-starter](https://github.com/yurievyuri/claude-starter)** provides engineering rules for Claude Code projects. The rules explain which failures they prevent. Rules under CC BY 4.0, scripts under MIT.
+- **[website-editorial-rules](https://github.com/yurievyuri/website-editorial-rules)** covers writing, fact-checking and preparing website content for search and AI assistants. Rules under CC BY 4.0, tools under MIT.
+- **[php-address-parser](https://github.com/yurievyuri/php-address-parser)** splits free-form postal addresses into street, city, postcode and country in PHP 8.2+. MIT.
+- **[macproxy](https://github.com/yurievyuri/macproxy)** gives apps and AI agents individual keys to access Calendar and Reminders on a Mac. MIT.
 
 ## Yura Yurev: key facts
 
 | | |
 |---|---|
 | **Current job** | Senior Developer at [Currency Solutions](https://currencysolutions.com), London, since July 2023 |
-| **Specialism** | CRM development and integration: Bitrix24, Asterisk telephony, WhatsApp Business, ERP, process automation |
-| **Core stack** | PHP, Symfony, Laravel, JavaScript, TypeScript, React, Next.js, Go, AWS |
-| **AI work** | MCP servers, LLM integration, model routing across several providers |
-| **Open to** | Senior full-stack and backend roles |
+| **Specialism** | Legacy modernisation, CRM integrations, telephony and cloud infrastructure |
+| **Core stack** | PHP, Symfony, Laravel, JavaScript, TypeScript, React, Next.js, AWS, Go for services and tooling |
+| **AI work** | MCP servers, RAG, hybrid search, PostgreSQL with pgvector, model routing |
+| **Open to** | Senior full-stack, senior backend and hands-on tech lead roles |
 | **Languages** | English (full working proficiency), Russian (native) |
 | **Name** | Also spelled Yuri Yuriev; in Russian, Юрий Юрьев |
 
